@@ -1,6 +1,6 @@
 # Agent Instructions - X Bookmarks Explorer
 
-This file provides guidance for AI agents (including Mistral Vibe) working on this project.
+This file provides guidance for AI agents working on this project.
 
 ## Project Overview
 
